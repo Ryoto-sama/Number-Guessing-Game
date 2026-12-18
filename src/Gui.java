@@ -46,8 +46,8 @@ public class Gui extends JFrame implements ActionListener, KeyListener {
                 " 2. You shall enter a number between 0 and 100." +
                 "<br> 3. You have 10 attempts to guess the number." +
                 "<br> 4. After submitting(By pressing either the button or enter key on keyboard) a number a message will show." +
-                "<br> 5. If the message is \"High\" then that means the number you enterred is greater than the number to find and the difference between the 2 numbers is in between 10-20 numbers." +
-                "<br> 6. If the message is \"Low\" then that means the number you enterred is smaller than the number to find and the difference between the 2 numbers if in between 1-20 numbers." +
+                "<br> 5. If the message is \"High\" then that means the number you entered is greater than the number to find and the difference between the 2 numbers is in between 10-20 numbers." +
+                "<br> 6. If the message is \"Low\" then that means the number you entered is smaller than the number to find and the difference between the 2 numbers if in between 1-20 numbers." +
                 "<br> 7. If word \"Very\" is used then that means the difference between the numbers is more than 20." +
                 "<br> 8. If word \"Close\" is used then that means the difference is less than 10 numbers." +
                 "</html>");
